@@ -1,4 +1,4 @@
-# ScisciJP2024
+# pecaLive
 
 小笠原 やきん 的记事本
 
